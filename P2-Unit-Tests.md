@@ -2,7 +2,7 @@ The current FPGA and PNUT release is: 2015-10-13
 
 # Results
 
-    ABS     : FAIL
+    ABS     : FAIL (tests 3 and 6)
     ADD     : Pass
     ADDS    : Pass
     ADDSX   : Pass
@@ -13,7 +13,7 @@ The current FPGA and PNUT release is: 2015-10-13
     CMPS    : Pass
     CMPSUB  : Pass
     CMPSX   : Pass
-    CMPX    : FAIL
+    CMPX    : FAIL (tests 9 and 10)
 
 # Not Implemented
 
