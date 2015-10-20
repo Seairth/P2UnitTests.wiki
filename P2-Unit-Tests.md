@@ -13,7 +13,7 @@ The current FPGA and PNUT release is: 2015-10-13
     CMPS    : Pass
     CMPSUB  : Pass
     CMPSX   : Pass
-    CMPX    : FAIL (tests 9 and 10)
+    CMPX    : Pass
 
 # Not Implemented
 
