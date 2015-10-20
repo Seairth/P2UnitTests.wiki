@@ -1,8 +1,6 @@
-# P2 Unit Tests
-
 The current FPGA and PNUT release is: 2015-10-13
 
-## Results
+# Results
 
     ABS     : FAIL
     ADD     : Pass
@@ -17,7 +15,7 @@ The current FPGA and PNUT release is: 2015-10-13
     CMPSX   : Pass
     CMPX    : FAIL
 
-## Not Implemented
+# Not Implemented
 
     ADDCNT  : Unknown
     ALLOWI  : Unknown
