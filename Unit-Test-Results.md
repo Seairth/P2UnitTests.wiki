@@ -1,7 +1,3 @@
-The current FPGA and PNUT release is: 2015-10-13
-
-# Results
-
     ABS     : FAIL (C: result[31], but should be S[31])
     ADD     : Pass
     ADDS    : Pass
@@ -37,24 +33,3 @@ The current FPGA and PNUT release is: 2015-10-13
     REV     : Pass
     ROL     : FAIL (C: last bit rotated out, but should be D[31])
     ROR     : FAIL (C: last bit rotated out, but should be D[0])
-
-# Not Implemented
-
-    ADDCNT  : Unknown
-    ALLOWI  : Unknown
-    ALTDS   : Unknown
-    ANYB    : Unknown
-    AUGD    : Unknown
-    AUGS    : Unknown
-    BOTONE  : Unknown
-    CALL    : Unknown
-    CALLA   : Unknown
-    CALLB   : Unknown
-    CALLD   : Unknown
-    CLKSET  : Unknown
-    CLRB    : Unknown
-    CMPM    : Unknown
-    CMPR    : Unknown
-    COGID   : Unknown
-    COGINIT : Unknown
-    COGSTOP : Unknown
