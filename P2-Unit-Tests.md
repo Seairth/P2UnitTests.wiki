@@ -2,7 +2,7 @@ The current FPGA and PNUT release is: 2015-10-13
 
 # Results
 
-    ABS     : FAIL (tests 3 and 6)
+    ABS     : FAIL (C: result[31], but should be S[31])
     ADD     : Pass
     ADDS    : Pass
     ADDSX   : Pass
