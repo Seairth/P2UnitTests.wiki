@@ -31,6 +31,12 @@ The current FPGA and PNUT release is: 2015-10-13
     NEGNC   : FAIL (C: result[31], but should be S[31])
     NEGNZ   : FAIL (C: result[31], but should be S[31])
     NEGZ    : FAIL (C: result[31], but should be S[31])
+    OR      : Pass
+    RCL     : FAIL (C: last bit rotated out, but should be D[31])
+    RCR     : FAIL (C: last bit rotated out, but should be D[0])
+    REV     : Pass
+    ROL     : FAIL (C: last bit rotated out, but should be D[31])
+    ROR     : FAIL (C: last bit rotated out, but should be D[0])
 
 # Not Implemented
 
