@@ -14,6 +14,10 @@ The current FPGA and PNUT release is: 2015-10-13
     CMPSUB  : Pass
     CMPSX   : Pass
     CMPX    : Pass
+    MAX     : FAIL (C: S<D, but should be D<S)
+    MAXS    : FAIL (C: S<D, but should be D<S)
+    MIN     : Pass?
+    MINS    : Pass?
 
 # Not Implemented
 
