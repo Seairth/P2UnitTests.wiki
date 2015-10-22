@@ -70,6 +70,8 @@
     SETWORD : Not Tested
     SEUSSF  : Not Tested
     SEUSSR  : Not Tested
+    SHL     : Not Tested
+    SHR     : Not Tested
     SPLITB  : Not Tested
     SPLITW  : Not Tested
     SUB     : Not Tested
