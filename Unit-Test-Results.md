@@ -5,8 +5,10 @@
     ADDX    : Pass
     AND     : Pass
     ANDN    : Pass
-    BOTONE  : Fail (different behavior for S=0 or #0)
+    BOTONE  : Pass
+    CLRB    : Pass
     CMP     : Pass
+    CMPR    : Pass
     CMPS    : Pass
     CMPSUB  : Pass
     CMPSX   : Pass
@@ -16,6 +18,7 @@
     GETD    : Pass
     GETS    : Pass
     INCMOD  : Pass
+    ISOB    : Pass
     MAX     : FAIL (C: S<D, but should be D<S)
     MAXS    : FAIL (C: S<D, but should be D<S)
     MIN     : Pass? (Z: result=0, but used to be S=0)
@@ -31,10 +34,17 @@
     NEGNC   : FAIL (C: result[31], but should be S[31])
     NEGNZ   : FAIL (C: result[31], but should be S[31])
     NEGZ    : FAIL (C: result[31], but should be S[31])
+    NOTB    : Pass
     OR      : Pass
     RCL     : FAIL (C: last bit rotated out, but should be D[31])
     RCR     : FAIL (C: last bit rotated out, but should be D[0])
     REV     : Pass
     ROL     : FAIL (C: last bit rotated out, but should be D[31])
     ROR     : FAIL (C: last bit rotated out, but should be D[0])
+    SAR     : FAIL (C: last bit rotated out, but should be D[0])
+    SETB    : Pass
+    SETBC   : Pass
+    SETBNC  : Pass
+    SETBNZ  : Pass
+    SETBZ   : Pass
     TOPONE  : Pass
