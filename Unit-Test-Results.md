@@ -1,4 +1,4 @@
-    ABS     : FAIL (C: result[31], but should be S[31])
+    ABS     : Pass
     ADD     : Pass
     ADDS    : Pass
     ADDSX   : Pass
@@ -28,8 +28,8 @@
     MAXS    : FAIL (C: S<D, but should be D<S)
     MERGEB  : Not Tested
     MERGEW  : Not Tested
-    MIN     : Pass? (Z: result=0, but used to be S=0)
-    MINS    : Pass? (Z: result=0, but used to be S=0)
+    MIN     : Pass
+    MINS    : Pass
     MOV     : Pass
     MOVBYTS : Pass
     MUL     : Not Tested
@@ -38,24 +38,24 @@
     MUXNC   : Pass
     MUXNZ   : Pass
     MUXZ    : Pass
-    NEG     : FAIL (C: result[31], but should be S[31])
-    NEGC    : FAIL (C: result[31], but should be S[31])
-    NEGNC   : FAIL (C: result[31], but should be S[31])
-    NEGNZ   : FAIL (C: result[31], but should be S[31])
-    NEGZ    : FAIL (C: result[31], but should be S[31])
+    NEG     : Pass
+    NEGC    : Pass
+    NEGNC   : Pass
+    NEGNZ   : Pass
+    NEGZ    : Pass
     NOT     : Not Tested
     NOTB    : Pass
     OR      : Pass
-    RCL     : FAIL (C: last bit rotated out, but should be D[31])
-    RCR     : FAIL (C: last bit rotated out, but should be D[0])
+    RCL     : Pass
+    RCR     : Pass
     REV     : Pass
-    ROL     : FAIL (C: last bit rotated out, but should be D[31])
+    ROL     : Pass
     ROLBYTE : Not Tested
     ROLNIB  : Not Tested
     ROLWORD : Not Tested
-    ROR     : FAIL (C: last bit rotated out, but should be D[0])
+    ROR     : Pass
     SAL     : Not Tested
-    SAR     : FAIL (C: last bit rotated out, but should be D[0])
+    SAR     : Pass
     SETB    : Pass
     SETBC   : Pass
     SETBNC  : Pass
