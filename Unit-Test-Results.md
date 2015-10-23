@@ -78,7 +78,7 @@
     SUBR    : Pass
     SUBS    : Pass
     SUBSX   : Pass
-    SUBX    : Not Tested
+    SUBX    : FAIL (seems to ignore initial C/Z)
     SUMC    : Not Tested
     SUMNC   : Not Tested
     SUMNZ   : Not Tested
