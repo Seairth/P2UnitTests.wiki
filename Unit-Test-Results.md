@@ -17,11 +17,11 @@
     CMPX    : Pass
     DECMOD  : Pass
     DECOD   : Pass
-    GETBYTE : Not Tested
+    GETBYTE : Pass
     GETD    : Pass
-    GETNIB  : Not Tested
+    GETNIB  : Pass
     GETS    : Pass
-    SETWORD : Not Tested
+    GETWORD : Pass
     INCMOD  : Pass
     ISOB    : Pass
     MAX     : Pass
@@ -43,16 +43,16 @@
     NEGNC   : Pass
     NEGNZ   : Pass
     NEGZ    : Pass
-    NOT     : Not Tested
+    NOT     : Pass
     NOTB    : Pass
     OR      : Pass
     RCL     : Pass
     RCR     : Pass
     REV     : Pass
     ROL     : Pass
-    ROLBYTE : Not Tested
-    ROLNIB  : Not Tested
-    ROLWORD : Not Tested
+    ROLBYTE : Pass
+    ROLNIB  : Pass
+    ROLWORD : Pass
     ROR     : Pass
     SAL     : Not Tested
     SAR     : Pass
@@ -60,14 +60,14 @@
     SETBC   : Pass
     SETBNC  : Pass
     SETBNZ  : Pass
-    SETBYTE : Not Tested
+    SETBYTE : Pass
     SETBZ   : Pass
-    SETCZ   : Not Tested
+    SETCZ   : Pass
     SETD    : Not Tested
     SETI    : Not Tested
-    SETNIB  : Not Tested
+    SETNIB  : Pass
     SETS    : Not Tested
-    SETWORD : Not Tested
+    SETWORD : Pass
     SEUSSF  : Not Tested
     SEUSSR  : Not Tested
     SHL     : Not Tested
