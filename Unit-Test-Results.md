@@ -63,10 +63,10 @@
     SETBYTE : Pass
     SETBZ   : Pass
     SETCZ   : Pass
-    SETD    : Not Tested
-    SETI    : Not Tested
+    SETD    : Pass
+    SETI    : Pass
     SETNIB  : Pass
-    SETS    : Not Tested
+    SETS    : Pass
     SETWORD : Pass
     SEUSSF  : Not Tested
     SEUSSR  : Not Tested
@@ -79,12 +79,12 @@
     SUBS    : Pass
     SUBSX   : Pass
     SUBX    : FAIL (PNUT Bug: SUBX is being encoded as SUBS)
-    SUMC    : Not Tested
-    SUMNC   : Not Tested
-    SUMNZ   : Not Tested
-    SUMZ    : Not Tested
+    SUMC    : Pass
+    SUMNC   : Pass
+    SUMNZ   : Pass
+    SUMZ    : Pass
     TEST    : Pass
     TESTB   : Pass
     TESTN   : Pass
     TOPONE  : Pass
-    XOR     : Not Tested
+    XOR     : Pass
