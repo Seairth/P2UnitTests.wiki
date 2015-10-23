@@ -70,14 +70,14 @@
     SETWORD : Pass
     SEUSSF  : Not Tested
     SEUSSR  : Not Tested
-    SHL     : Not Tested
-    SHR     : Not Tested
+    SHL     : Pass
+    SHR     : Pass
     SPLITB  : Not Tested
     SPLITW  : Not Tested
-    SUB     : Not Tested
-    SUBR    : Not Tested
-    SUBS    : Not Tested
-    SUBSX   : Not Tested
+    SUB     : Pass
+    SUBR    : Pass
+    SUBS    : Pass
+    SUBSX   : Pass
     SUBX    : Not Tested
     SUMC    : Not Tested
     SUMNC   : Not Tested
