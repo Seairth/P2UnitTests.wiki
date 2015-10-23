@@ -83,8 +83,8 @@
     SUMNC   : Not Tested
     SUMNZ   : Not Tested
     SUMZ    : Not Tested
-    TEST    : Not Tested
-    TESTB   : Not Tested
-    TESTN   : Not Tested
+    TEST    : Pass
+    TESTB   : Pass
+    TESTN   : Pass
     TOPONE  : Pass
     XOR     : Not Tested
