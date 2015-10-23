@@ -24,8 +24,8 @@
     SETWORD : Not Tested
     INCMOD  : Pass
     ISOB    : Pass
-    MAX     : FAIL (C: S<D, but should be D<S)
-    MAXS    : FAIL (C: S<D, but should be D<S)
+    MAX     : Pass
+    MAXS    : Pass
     MERGEB  : Not Tested
     MERGEW  : Not Tested
     MIN     : Pass
