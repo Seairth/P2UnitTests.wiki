@@ -26,8 +26,8 @@
     ISOB    : Pass
     MAX     : Pass
     MAXS    : Pass
-    MERGEB  : Not Tested
-    MERGEW  : Not Tested
+    MERGEB  : Pass
+    MERGEW  : Pass
     MIN     : Pass
     MINS    : Pass
     MOV     : Pass
@@ -68,12 +68,12 @@
     SETNIB  : Pass
     SETS    : Pass
     SETWORD : Pass
-    SEUSSF  : Not Tested
-    SEUSSR  : Not Tested
+    SEUSSF  : Pass
+    SEUSSR  : Pass
     SHL     : Pass
     SHR     : Pass
-    SPLITB  : Not Tested
-    SPLITW  : Not Tested
+    SPLITB  : Pass
+    SPLITW  : Pass
     SUB     : Pass
     SUBR    : Pass
     SUBS    : Pass
