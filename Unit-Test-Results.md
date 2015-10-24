@@ -5,11 +5,11 @@
     ADDX    : Pass
     AND     : Pass
     ANDN    : Pass
-    ANYB    : Not Tested
+    ANYB    : Pass
     BOTONE  : Pass
     CLRB    : Pass
     CMP     : Pass
-    CMPM    : Not Tested
+    CMPM    : Pass
     CMPR    : Pass
     CMPS    : Pass
     CMPSUB  : Pass
@@ -32,8 +32,8 @@
     MINS    : Pass
     MOV     : Pass
     MOVBYTS : Pass
-    MUL     : Not Tested
-    MULS    : Not Tested
+    MUL     : Pass
+    MULS    : Pass
     MUXC    : Pass
     MUXNC   : Pass
     MUXNZ   : Pass
@@ -54,7 +54,7 @@
     ROLNIB  : Pass
     ROLWORD : Pass
     ROR     : Pass
-    SAL     : Not Tested
+    SAL     : Pass
     SAR     : Pass
     SETB    : Pass
     SETBC   : Pass
