@@ -78,7 +78,7 @@
     SUBR    : Pass
     SUBS    : Pass
     SUBSX   : Pass
-    SUBX    : FAIL (PNUT Bug: SUBX is being encoded as SUBS)
+    SUBX    : Pass
     SUMC    : Pass
     SUMNC   : Pass
     SUMNZ   : Pass
