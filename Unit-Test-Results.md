@@ -19,6 +19,10 @@
     CMPX        : Pass
     DECMOD      : Pass
     DECOD       : Pass
+    DJNS        : Pass
+    DJNZ        : Pass
+    DJS         : Pass
+    DJZ         : Pass
     GETBYTE     : Pass
     GETD        : Pass
     GETNIB      : Pass
@@ -88,5 +92,9 @@
     TEST        : Pass
     TESTB       : Pass
     TESTN       : Pass
+    TJNS        : Pass
+    TJNZ        : Pass
+    TJS         : Pass
+    TJZ         : Pass
     TOPONE      : Pass
     XOR         : Pass
