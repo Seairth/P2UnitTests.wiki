@@ -1,4 +1,4 @@
-    ABS         : Pass
+    ABS         : Fail (C is not always set to S[31]
     ADD         : Pass
     ADDCT1      : Not Tested
     ADDCT2      : Not Tested
